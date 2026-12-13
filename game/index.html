@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RINGFALL — 12x12 arena sheds a ring every 2 turns, 5 heroes, 4 classes, 14 enemies, 3 maps, 1 falling edge</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #171233; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="RINGFALL turn-based tactics: a 12 by 12 arena sheds its outer ring every 2 turns; push enemies onto the falling edge"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
